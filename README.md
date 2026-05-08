@@ -28,14 +28,6 @@ npm start
 
 前端开发服务器将运行在 http://localhost:4200
 
-### 单容器 Docker 部署
-
-从项目根目录 `repo/` 执行，使用上一级目录的独立 Dockerfile：
-
-```bash
-docker build -f ../Dockerfile -t pdf-merger-pro .
-docker run -d --name pdf-merger-pro -p 3000:80 -v pdf-uploads:/app/uploads -v pdf-merged:/app/merged -v pdf-previews:/app/previews pdf-merger-pro
-```
 
 ## 🔗 服务地址 (Services)
 
